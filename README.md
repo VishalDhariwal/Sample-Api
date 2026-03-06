@@ -29,18 +29,6 @@ Frontend
 - React
 - Axios
 
-Project Structure
-
-backend/
- ├── app/
- │   ├── main.py
- │   ├── models/
- │   ├── schemas/
- │   ├── routes/
- │   ├── services/
- │   └── database.py
- ├── requirements.txt
-
 Main Endpoints
 
 Auth
